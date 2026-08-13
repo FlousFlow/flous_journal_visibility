@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Add a "Hidden Journals" page on the user form (admins only).
+         Hidden on the admin's own record: the admin cannot be restricted. -->
+    <record id="view_users_form_hidden_journals" model="ir.ui.view">
+        <field name="name">res.users.form.hidden.journals.flous</field>
+        <field name="model">res.users</field>
+        <field name="inherit_id" ref="base.view_users_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//notebook" position="inside">
+                <page name="hidden_journals" string="Hidden Journals"
+                      groups="base.group_system"
+                      invisible="is_admin">
+                    <list>
+                        <field name="hidden_journal_ids"/>
+                    </list>
+                </page>
+            </xpath>
+        </field>
+    </record>
+</odoo>
