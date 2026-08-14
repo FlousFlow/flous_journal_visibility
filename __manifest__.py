@@ -8,17 +8,48 @@
     'category': 'Accounting',
     'summary': 'Hide specific accounting journals from specific users.',
     'description': """
-Journal Visibility Control
-===========================
-Choose which accounting journals (الدفاتر) each user can see.
+<section class="oe_container">
+<div class="oe_row oe_spaced">
+<h2 class="oe_slogan">Journal Visibility per User</h2>
+<p class="oe_mt32">
+Hide specific accounting journals from specific users. Restricted
+users cannot see the journal, its moves, or its move lines.
+System administrators always see every journal.
+</p>
+</div>
+</section>
 
-* On the user form: select the journals to hide for that user.
-* On the journal form: select the users restricted from that journal.
-* Both sides share one relation table, so they stay in sync automatically.
-* Enforced with real record rules: the user cannot read the journal, its
-  journal entries (account.move) or their lines (account.move.line).
-* Empty restriction = the user sees every journal.
-* System administrators always see every journal.
+<section class="oe_container oe_dark">
+<div class="oe_row oe_spaced">
+<h3 class="oe_slogan">Configure from the user form</h3>
+<div class="oe_span6">
+<img class="oe_picture oe_screenshot" src="screenshot_1_hidden_journals.png"/>
+</div>
+<div class="oe_span6">
+<p class="oe_mt32">
+Administrators pick the hidden journals on the user's
+"Hidden Journals" page. An empty list means the user sees
+every journal.
+</p>
+</div>
+</div>
+</section>
+
+<section class="oe_container">
+<div class="oe_row oe_spaced">
+<h3 class="oe_slogan">Or from the journal itself</h3>
+<div class="oe_span6">
+<img class="oe_picture oe_screenshot" src="screenshot_2_journal_restricted_users.png"/>
+</div>
+<div class="oe_span6">
+<p class="oe_mt32">
+Use the journal's "Restricted Users" tab. Both sides stay in
+sync natively. Restrictions are enforced with real record rules
+on account.journal, account.move and account.move.line.
+</p>
+</div>
+</div>
+</section>
 """,
     'author': 'Flous Flow',
     'maintainer': 'Flous Flow',
